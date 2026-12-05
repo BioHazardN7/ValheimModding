@@ -1,0 +1,76 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Machine-local paths. Change GamePath to your Valheim folder (or pass -p:GamePath=... to dotnet build).
+       BepinexPath and JotunnPath end with a trailing separator. BepInEx libraries (0Harmony.dll, BepInEx.dll)
+       are taken from <BepinexPath>core\, Jotunn.dll from <JotunnPath>. -->
+  <PropertyGroup>
+    <GamePath Condition="'$(GamePath)' == ''">F:\SteamLibrary\steamapps\common\Valheim</GamePath>
+    <BepinexPath Condition="'$(BepinexPath)' == ''">$(GamePath)\BepInEx\</BepinexPath>
+    <JotunnPath Condition="'$(JotunnPath)' == ''">$(BepinexPath)plugins\ValheimModding-Jotunn\</JotunnPath>
+    <GameManaged Condition="'$(GameManaged)' == ''">$(GamePath)\valheim_Data\Managed\</GameManaged>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>ExtendedPortalSystem</AssemblyName>
+    <RootNamespace>ExtendedPortalSystem</RootNamespace>
+    <LangVersion>10.0</LangVersion>
+    <Deterministic>true</Deterministic>
+
+    <!-- Keep in sync with ExtendedPortalSystem.cs (Version constant). -->
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Authors>BioHazardN7</Authors>
+    <Company>BioHazardN7</Company>
+    <Product>ExtendedPortalSystem</Product>
+    <Copyright>Copyright (c) BioHazardN7</Copyright>
+
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Lets `dotnet build` work without Visual Studio's targeting packs. -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <!-- Makes the game's non-public members reachable at build time (nothing is written to the game folder). -->
+    <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <!-- Translations are built into the DLL; a file with the same name next to the DLL overrides the built-in one. -->
+  <ItemGroup>
+    <EmbeddedResource Include="Localizations\*.json" LogicalName="Localizations.%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <!-- Textures and icons of the portals (see PortalVisualSettings.cs): built into the DLL when it is compiled. -->
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\*.png" LogicalName="Assets.%(Filename)%(Extension)" />
+    <!-- The backgrounds of the loading screen: BG_<Biome>_<Index>.jpg, any number of them for every biome. -->
+    <EmbeddedResource Include="Assets\BG_*.jpg" LogicalName="Assets.%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="0Harmony"><HintPath>$(BepinexPath)core\0Harmony.dll</HintPath></Reference>
+    <Reference Include="BepInEx"><HintPath>$(BepinexPath)core\BepInEx.dll</HintPath></Reference>
+    <Reference Include="Jotunn"><HintPath>$(JotunnPath)Jotunn.dll</HintPath></Reference>
+
+    <Reference Include="assembly_guiutils" Publicize="true"><HintPath>$(GameManaged)assembly_guiutils.dll</HintPath></Reference>
+    <Reference Include="assembly_utils" Publicize="true"><HintPath>$(GameManaged)assembly_utils.dll</HintPath></Reference>
+    <Reference Include="assembly_valheim" Publicize="true"><HintPath>$(GameManaged)assembly_valheim.dll</HintPath></Reference>
+    <Reference Include="Splatform" Publicize="true"><HintPath>$(GameManaged)Splatform.dll</HintPath></Reference>
+    <Reference Include="Unity.TextMeshPro"><HintPath>$(GameManaged)Unity.TextMeshPro.dll</HintPath></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(GameManaged)UnityEngine.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.AnimationModule"><HintPath>$(GameManaged)UnityEngine.AnimationModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.AssetBundleModule"><HintPath>$(GameManaged)UnityEngine.AssetBundleModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.AudioModule"><HintPath>$(GameManaged)UnityEngine.AudioModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(GameManaged)UnityEngine.CoreModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.IMGUIModule"><HintPath>$(GameManaged)UnityEngine.IMGUIModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(GameManaged)UnityEngine.InputLegacyModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule"><HintPath>$(GameManaged)UnityEngine.ParticleSystemModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.PhysicsModule"><HintPath>$(GameManaged)UnityEngine.PhysicsModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(GameManaged)UnityEngine.TextRenderingModule.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>$(GameManaged)UnityEngine.UI.dll</HintPath></Reference>
+    <Reference Include="UnityEngine.UIModule"><HintPath>$(GameManaged)UnityEngine.UIModule.dll</HintPath></Reference>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Μετάλλευμα χρυσού",
+  "MODR_GoldOre_desc": "Εξευγενισμένο μετάλλευμα χρυσού υψηλής ποιότητας. <color=yellow>Θα πάρετε καλή τιμή για αυτό.",
+  "MODR_GoldOreLowGrade": "Μετάλλευμα χρυσού χαμηλής ποιότητας",
+  "MODR_GoldOreLowGrade_desc": "Μετάλλευμα χρυσού χαμηλής ποιότητας, γεμάτο ακαθαρσίες. <color=yellow>Ωστόσο, μπορεί να πουληθεί.",
+  "MODR_GoldIngot": "Χρυσή ράβδος",
+  "MODR_GoldIngot_desc": "Ράβδος καθαρού χρυσού τέλειας ποιότητας. <color=yellow>Οποιοσδήποτε θα πλήρωνε μια περιουσία γι’ αυτήν!",
+  "MODR_GoldStack": "Στοίβα χρυσού",
+  "MODR_GoldStack_desc": "Μια προσεγμένη στοίβα από ράβδους καθαρού χρυσού για διακόσμηση.",
+  "MODR_GoldDeposit": "Κοίτασμα χρυσού",
+  "MODR_IronDeposit": "Κοίτασμα σιδήρου",
+  "MODR_SilverDeposit": "Κοίτασμα αργύρου",
+  "MODR_BlackmetalDeposit": "Κοίτασμα μαύρου μετάλλου",
+  "MODR_CoalDeposit": "Φλέβα άνθρακα"
+}

@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Golderz",
+  "MODR_GoldOre_desc": "Veredeltes, hochwertiges Golderz. <color=yellow>Dafür gibt es einen guten Preis.",
+  "MODR_GoldOreLowGrade": "Minderwertiges Golderz",
+  "MODR_GoldOreLowGrade_desc": "Minderwertiges Golderz voller Verunreinigungen. <color=yellow>Verkaufen kann man es trotzdem.",
+  "MODR_GoldIngot": "Goldbarren",
+  "MODR_GoldIngot_desc": "Ein Barren aus reinem Gold in makelloser Qualität. <color=yellow>Jeder würde ein Vermögen dafür zahlen!",
+  "MODR_GoldStack": "Goldstapel",
+  "MODR_GoldStack_desc": "Ein ordentlicher Stapel Goldbarren zur Dekoration.",
+  "MODR_GoldDeposit": "Goldvorkommen",
+  "MODR_IronDeposit": "Eisenvorkommen",
+  "MODR_SilverDeposit": "Silbervorkommen",
+  "MODR_BlackmetalDeposit": "Schwarzmetallvorkommen",
+  "MODR_CoalDeposit": "Kohleflöz"
+}

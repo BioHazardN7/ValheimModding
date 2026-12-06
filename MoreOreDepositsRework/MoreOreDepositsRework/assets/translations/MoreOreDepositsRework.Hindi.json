@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "सोने का अयस्क",
+  "MODR_GoldOre_desc": "परिष्कृत, उच्च गुणवत्ता वाला सोने का अयस्क। <color=yellow>इसके अच्छे दाम मिलेंगे।",
+  "MODR_GoldOreLowGrade": "निम्न गुणवत्ता का सोने का अयस्क",
+  "MODR_GoldOreLowGrade_desc": "अशुद्धियों से भरा निम्न गुणवत्ता का सोने का अयस्क। <color=yellow>फिर भी इसे बेचा जा सकता है।",
+  "MODR_GoldIngot": "सोने की सिल्ली",
+  "MODR_GoldIngot_desc": "उत्तम गुणवत्ता की शुद्ध सोने की सिल्ली। <color=yellow>कोई भी इसके लिए मोटी रकम चुका देगा!",
+  "MODR_GoldStack": "सोने का ढेर",
+  "MODR_GoldStack_desc": "सजावट के लिए शुद्ध सोने की सिल्लियों का सुव्यवस्थित ढेर।",
+  "MODR_GoldDeposit": "सोने का भंडार",
+  "MODR_IronDeposit": "लोहे का भंडार",
+  "MODR_SilverDeposit": "चाँदी का भंडार",
+  "MODR_BlackmetalDeposit": "काली धातु का भंडार",
+  "MODR_CoalDeposit": "कोयले की परत"
+}

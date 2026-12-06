@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Gouderts",
+  "MODR_GoldOre_desc": "Verfijnd gouderts van hoge kwaliteit. <color=yellow>Dit brengt een goede prijs op.",
+  "MODR_GoldOreLowGrade": "Gouderts van lage kwaliteit",
+  "MODR_GoldOreLowGrade_desc": "Gouderts van lage kwaliteit vol onzuiverheden. <color=yellow>Het is nog steeds te verkopen.",
+  "MODR_GoldIngot": "Goudstaaf",
+  "MODR_GoldIngot_desc": "Een staaf puur goud van perfecte kwaliteit. <color=yellow>Iedereen zou er een fortuin voor betalen!",
+  "MODR_GoldStack": "Goudstapel",
+  "MODR_GoldStack_desc": "Een nette stapel staven puur goud ter decoratie.",
+  "MODR_GoldDeposit": "Goudafzetting",
+  "MODR_IronDeposit": "IJzerafzetting",
+  "MODR_SilverDeposit": "Zilverafzetting",
+  "MODR_BlackmetalDeposit": "Zwartmetaalafzetting",
+  "MODR_CoalDeposit": "Steenkoolader"
+}

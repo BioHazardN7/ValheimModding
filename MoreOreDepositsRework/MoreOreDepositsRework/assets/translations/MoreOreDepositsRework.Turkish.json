@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Altın cevheri",
+  "MODR_GoldOre_desc": "Rafine edilmiş, yüksek kaliteli altın cevheri. <color=yellow>İyi bir fiyata satılır.",
+  "MODR_GoldOreLowGrade": "Düşük kaliteli altın cevheri",
+  "MODR_GoldOreLowGrade_desc": "Safsızlıklarla dolu, düşük kaliteli altın cevheri. <color=yellow>Yine de satılabilir.",
+  "MODR_GoldIngot": "Altın külçe",
+  "MODR_GoldIngot_desc": "Kusursuz kalitede saf altın külçe. <color=yellow>Herkes bunun için servet öderdi!",
+  "MODR_GoldStack": "Altın yığını",
+  "MODR_GoldStack_desc": "Süs olarak kullanılacak düzenli bir saf altın külçe yığını.",
+  "MODR_GoldDeposit": "Altın yatağı",
+  "MODR_IronDeposit": "Demir yatağı",
+  "MODR_SilverDeposit": "Gümüş yatağı",
+  "MODR_BlackmetalDeposit": "Kara metal yatağı",
+  "MODR_CoalDeposit": "Kömür damarı"
+}

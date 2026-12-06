@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "金矿石",
+  "MODR_GoldOre_desc": "经过提炼的高品质金矿石。 <color=yellow>能卖个好价钱。",
+  "MODR_GoldOreLowGrade": "低品位金矿石",
+  "MODR_GoldOreLowGrade_desc": "含有大量杂质的低品质金矿石。 <color=yellow>不过仍然可以出售。",
+  "MODR_GoldIngot": "金锭",
+  "MODR_GoldIngot_desc": "品质完美的纯金锭。 <color=yellow>任何人都愿意花大价钱买下它！",
+  "MODR_GoldStack": "金锭堆",
+  "MODR_GoldStack_desc": "一堆整齐码放的纯金锭，可作装饰。",
+  "MODR_GoldDeposit": "金矿脉",
+  "MODR_IronDeposit": "铁矿脉",
+  "MODR_SilverDeposit": "银矿脉",
+  "MODR_BlackmetalDeposit": "黑金属矿脉",
+  "MODR_CoalDeposit": "煤矿脉"
+}

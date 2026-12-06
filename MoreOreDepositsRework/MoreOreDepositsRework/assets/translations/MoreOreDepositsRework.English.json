@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Gold ore",
+  "MODR_GoldOre_desc": "Refined, high-quality gold ore. <color=yellow>It will fetch a good price.",
+  "MODR_GoldOreLowGrade": "Low-grade gold ore",
+  "MODR_GoldOreLowGrade_desc": "Low-quality gold ore full of impurities. <color=yellow>Still, it can be sold.",
+  "MODR_GoldIngot": "Gold ingot",
+  "MODR_GoldIngot_desc": "A bar of pure gold of perfect quality. <color=yellow>Anyone would pay a fortune for it!",
+  "MODR_GoldStack": "Gold stack",
+  "MODR_GoldStack_desc": "A neat stack of pure gold ingots for decoration.",
+  "MODR_GoldDeposit": "Gold deposit",
+  "MODR_IronDeposit": "Iron deposit",
+  "MODR_SilverDeposit": "Silver deposit",
+  "MODR_BlackmetalDeposit": "Black metal deposit",
+  "MODR_CoalDeposit": "Coal seam"
+}

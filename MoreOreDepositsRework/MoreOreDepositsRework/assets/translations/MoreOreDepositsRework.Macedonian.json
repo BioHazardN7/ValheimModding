@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Златна руда",
+  "MODR_GoldOre_desc": "Рафинирана златна руда со висок квалитет. <color=yellow>За неа ќе добиете добра цена.",
+  "MODR_GoldOreLowGrade": "Златна руда со низок квалитет",
+  "MODR_GoldOreLowGrade_desc": "Златна руда со низок квалитет, полна со нечистотии. <color=yellow>Сепак може да се продаде.",
+  "MODR_GoldIngot": "Златна шипка",
+  "MODR_GoldIngot_desc": "Шипка од чисто злато со совршен квалитет. <color=yellow>Секој би платил богатство за неа!",
+  "MODR_GoldStack": "Куп злато",
+  "MODR_GoldStack_desc": "Уреден куп шипки од чисто злато за украс.",
+  "MODR_GoldDeposit": "Наоѓалиште на злато",
+  "MODR_IronDeposit": "Наоѓалиште на железо",
+  "MODR_SilverDeposit": "Наоѓалиште на сребро",
+  "MODR_BlackmetalDeposit": "Наоѓалиште на црн метал",
+  "MODR_CoalDeposit": "Јагленова жила"
+}

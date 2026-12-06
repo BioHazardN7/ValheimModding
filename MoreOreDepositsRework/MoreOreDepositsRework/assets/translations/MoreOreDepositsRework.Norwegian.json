@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Gullmalm",
+  "MODR_GoldOre_desc": "Raffinert gullmalm av høy kvalitet. <color=yellow>Den gir en god pris.",
+  "MODR_GoldOreLowGrade": "Gullmalm av lav kvalitet",
+  "MODR_GoldOreLowGrade_desc": "Gullmalm av dårlig kvalitet full av urenheter. <color=yellow>Den kan likevel selges.",
+  "MODR_GoldIngot": "Gullbarre",
+  "MODR_GoldIngot_desc": "En barre av rent gull i perfekt kvalitet. <color=yellow>Hvem som helst ville betalt en formue for den!",
+  "MODR_GoldStack": "Gullstabel",
+  "MODR_GoldStack_desc": "En ryddig stabel med barrer av rent gull som dekorasjon.",
+  "MODR_GoldDeposit": "Gullforekomst",
+  "MODR_IronDeposit": "Jernforekomst",
+  "MODR_SilverDeposit": "Sølvforekomst",
+  "MODR_BlackmetalDeposit": "Svartmetallforekomst",
+  "MODR_CoalDeposit": "Kullforekomst"
+}

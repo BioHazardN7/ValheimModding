@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Minereu de aur",
+  "MODR_GoldOre_desc": "Minereu de aur rafinat, de înaltă calitate. <color=yellow>Se va vinde la un preț bun.",
+  "MODR_GoldOreLowGrade": "Minereu de aur de calitate slabă",
+  "MODR_GoldOreLowGrade_desc": "Minereu de aur de calitate slabă, plin de impurități. <color=yellow>Totuși, poate fi vândut.",
+  "MODR_GoldIngot": "Lingou de aur",
+  "MODR_GoldIngot_desc": "Un lingou de aur pur, de calitate perfectă. <color=yellow>Oricine ar plăti o avere pentru el!",
+  "MODR_GoldStack": "Stivă de aur",
+  "MODR_GoldStack_desc": "O stivă îngrijită de lingouri de aur pur, pentru decor.",
+  "MODR_GoldDeposit": "Zăcământ de aur",
+  "MODR_IronDeposit": "Zăcământ de fier",
+  "MODR_SilverDeposit": "Zăcământ de argint",
+  "MODR_BlackmetalDeposit": "Zăcământ de metal negru",
+  "MODR_CoalDeposit": "Filon de cărbune"
+}

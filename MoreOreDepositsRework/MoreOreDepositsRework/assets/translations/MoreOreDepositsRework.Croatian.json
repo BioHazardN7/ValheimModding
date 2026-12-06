@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Zlatna ruda",
+  "MODR_GoldOre_desc": "Pročišćena zlatna ruda visoke kvalitete. <color=yellow>Za nju će se dobiti dobra cijena.",
+  "MODR_GoldOreLowGrade": "Zlatna ruda niske kvalitete",
+  "MODR_GoldOreLowGrade_desc": "Zlatna ruda niske kvalitete puna nečistoća. <color=yellow>Ipak se može prodati.",
+  "MODR_GoldIngot": "Zlatna poluga",
+  "MODR_GoldIngot_desc": "Poluga čistog zlata savršene kvalitete. <color=yellow>Svatko bi za nju platio bogatstvo!",
+  "MODR_GoldStack": "Hrpa zlata",
+  "MODR_GoldStack_desc": "Uredna hrpa poluga čistog zlata za ukras.",
+  "MODR_GoldDeposit": "Nalazište zlata",
+  "MODR_IronDeposit": "Nalazište željeza",
+  "MODR_SilverDeposit": "Nalazište srebra",
+  "MODR_BlackmetalDeposit": "Nalazište crnog metala",
+  "MODR_CoalDeposit": "Ugljena žila"
+}

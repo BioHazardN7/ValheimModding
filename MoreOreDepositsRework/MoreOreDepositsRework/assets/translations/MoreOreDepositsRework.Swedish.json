@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Guldmalm",
+  "MODR_GoldOre_desc": "Raffinerad guldmalm av hög kvalitet. <color=yellow>Den ger ett bra pris.",
+  "MODR_GoldOreLowGrade": "Guldmalm av låg kvalitet",
+  "MODR_GoldOreLowGrade_desc": "Guldmalm av dålig kvalitet full av föroreningar. <color=yellow>Den går ändå att sälja.",
+  "MODR_GoldIngot": "Guldtacka",
+  "MODR_GoldIngot_desc": "En tacka rent guld av perfekt kvalitet. <color=yellow>Vem som helst skulle betala en förmögenhet för den!",
+  "MODR_GoldStack": "Guldstapel",
+  "MODR_GoldStack_desc": "En prydlig stapel tackor av rent guld som dekoration.",
+  "MODR_GoldDeposit": "Guldfyndighet",
+  "MODR_IronDeposit": "Järnfyndighet",
+  "MODR_SilverDeposit": "Silverfyndighet",
+  "MODR_BlackmetalDeposit": "Svartmetallfyndighet",
+  "MODR_CoalDeposit": "Kolfyndighet"
+}

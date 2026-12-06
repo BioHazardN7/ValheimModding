@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Zlatá ruda",
+  "MODR_GoldOre_desc": "Rafinovaná zlatá ruda vysoké kvality. <color=yellow>Za tu se dá získat dobrá cena.",
+  "MODR_GoldOreLowGrade": "Zlatá ruda nízké kvality",
+  "MODR_GoldOreLowGrade_desc": "Zlatá ruda nízké kvality plná nečistot. <color=yellow>Přesto ji lze prodat.",
+  "MODR_GoldIngot": "Zlatý ingot",
+  "MODR_GoldIngot_desc": "Ingot čistého zlata dokonalé kvality. <color=yellow>Kdokoli by za něj zaplatil jmění!",
+  "MODR_GoldStack": "Hromada zlata",
+  "MODR_GoldStack_desc": "Úhledná hromada ingotů čistého zlata na ozdobu.",
+  "MODR_GoldDeposit": "Ložisko zlata",
+  "MODR_IronDeposit": "Ložisko železa",
+  "MODR_SilverDeposit": "Ložisko stříbra",
+  "MODR_BlackmetalDeposit": "Ložisko černého kovu",
+  "MODR_CoalDeposit": "Uhelná žíla"
+}

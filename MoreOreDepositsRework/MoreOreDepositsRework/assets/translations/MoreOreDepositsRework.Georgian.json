@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "ოქროს მადანი",
+  "MODR_GoldOre_desc": "დახვეწილი, მაღალი ხარისხის ოქროს მადანი. <color=yellow>მასში კარგ ფასს გადაგიხდიან.",
+  "MODR_GoldOreLowGrade": "დაბალი ხარისხის ოქროს მადანი",
+  "MODR_GoldOreLowGrade_desc": "დაბალი ხარისხის ოქროს მადანი, სავსე მინარევებით. <color=yellow>მაინც შეიძლება მისი გაყიდვა.",
+  "MODR_GoldIngot": "ოქროს ზოდი",
+  "MODR_GoldIngot_desc": "იდეალური ხარისხის სუფთა ოქროს ზოდი. <color=yellow>ნებისმიერი დიდ ქონებას გადაიხდიდა მისთვის!",
+  "MODR_GoldStack": "ოქროს გროვა",
+  "MODR_GoldStack_desc": "სუფთა ოქროს ზოდების მოწესრიგებული გროვა გასაფორმებლად.",
+  "MODR_GoldDeposit": "ოქროს საბადო",
+  "MODR_IronDeposit": "რკინის საბადო",
+  "MODR_SilverDeposit": "ვერცხლის საბადო",
+  "MODR_BlackmetalDeposit": "შავი ლითონის საბადო",
+  "MODR_CoalDeposit": "ნახშირის ფენა"
+}

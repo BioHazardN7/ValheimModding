@@ -1,0 +1,7 @@
+Bundle (Unity)
+   - Open MoreOreDepositsUnity with Unity Hub (Add -> select the folder).
+   - Tools -> Build MoreOreDepositsRework bundle
+   - Copy Assets\AssetBundles\more_ore_deposits_bundle (no extension) to MoreOreDepositsRework\assets\
+   - Prefabs in the bundle: MineRock_Gold, MineRock_Iron_Small, MineRock_Silver_Small, MineRock_Blackmetal,
+     MineRock_Coal, GoldOre, GoldOre_LowGrade + sprites GoldOre, GoldOre_LowGrade, GoldIngot
+   - The gold ingot and the gold stack use the existing gold_material of the bundle (it is included through the GoldOre prefab)

@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Kultamalmi",
+  "MODR_GoldOre_desc": "Jalostettua korkealaatuista kultamalmia. <color=yellow>Siitä saa hyvän hinnan.",
+  "MODR_GoldOreLowGrade": "Heikkolaatuinen kultamalmi",
+  "MODR_GoldOreLowGrade_desc": "Heikkolaatuista, epäpuhdasta kultamalmia. <color=yellow>Sen voi silti myydä.",
+  "MODR_GoldIngot": "Kultaharkko",
+  "MODR_GoldIngot_desc": "Harkko puhdasta kultaa täydellisessä laadussa. <color=yellow>Jokainen maksaisi siitä omaisuuden!",
+  "MODR_GoldStack": "Kultapino",
+  "MODR_GoldStack_desc": "Siisti pino puhtaita kultaharkkoja koristeeksi.",
+  "MODR_GoldDeposit": "Kultaesiintymä",
+  "MODR_IronDeposit": "Rautaesiintymä",
+  "MODR_SilverDeposit": "Hopeaesiintymä",
+  "MODR_BlackmetalDeposit": "Mustametalliesiintymä",
+  "MODR_CoalDeposit": "Hiiliesiintymä"
+}

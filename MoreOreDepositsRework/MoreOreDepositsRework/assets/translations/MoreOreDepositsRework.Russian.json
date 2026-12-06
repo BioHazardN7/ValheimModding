@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Золотая руда",
+  "MODR_GoldOre_desc": "Очищенная золотая руда высокого качества. <color=yellow>За неё дадут хорошую цену.",
+  "MODR_GoldOreLowGrade": "Низкопробная золотая руда",
+  "MODR_GoldOreLowGrade_desc": "Золотая руда низкого качества с примесями. <color=yellow>Всё же её можно продать.",
+  "MODR_GoldIngot": "Золотой слиток",
+  "MODR_GoldIngot_desc": "Слиток чистого золота идеального качества. <color=yellow>Любой отдаст за него целое состояние!",
+  "MODR_GoldStack": "Стопка золота",
+  "MODR_GoldStack_desc": "Аккуратная стопка слитков чистого золота для украшения.",
+  "MODR_GoldDeposit": "Залежь золота",
+  "MODR_IronDeposit": "Залежь железа",
+  "MODR_SilverDeposit": "Залежь серебра",
+  "MODR_BlackmetalDeposit": "Залежь чёрного металла",
+  "MODR_CoalDeposit": "Угольная жила"
+}

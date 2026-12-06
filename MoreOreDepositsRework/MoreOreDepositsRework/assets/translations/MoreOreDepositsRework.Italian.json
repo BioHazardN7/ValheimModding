@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Minerale d'oro",
+  "MODR_GoldOre_desc": "Minerale d'oro raffinato di alta qualità. <color=yellow>Si venderà a un buon prezzo.",
+  "MODR_GoldOreLowGrade": "Minerale d'oro di bassa qualità",
+  "MODR_GoldOreLowGrade_desc": "Minerale d'oro scadente, pieno di impurità. <color=yellow>Si può comunque vendere.",
+  "MODR_GoldIngot": "Lingotto d'oro",
+  "MODR_GoldIngot_desc": "Un lingotto d'oro puro di qualità perfetta. <color=yellow>Chiunque pagherebbe una fortuna per averlo!",
+  "MODR_GoldStack": "Pila d'oro",
+  "MODR_GoldStack_desc": "Una bella pila di lingotti d'oro puro per decorare.",
+  "MODR_GoldDeposit": "Giacimento d'oro",
+  "MODR_IronDeposit": "Giacimento di ferro",
+  "MODR_SilverDeposit": "Giacimento d'argento",
+  "MODR_BlackmetalDeposit": "Giacimento di metallo nero",
+  "MODR_CoalDeposit": "Filone di carbone"
+}

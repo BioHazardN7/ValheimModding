@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Aranyérc",
+  "MODR_GoldOre_desc": "Finomított, kiváló minőségű aranyérc. <color=yellow>Jó árat fizetnek érte.",
+  "MODR_GoldOreLowGrade": "Gyenge minőségű aranyérc",
+  "MODR_GoldOreLowGrade_desc": "Gyenge minőségű, szennyeződésekkel teli aranyérc. <color=yellow>Így is eladható.",
+  "MODR_GoldIngot": "Aranyrúd",
+  "MODR_GoldIngot_desc": "Tökéletes minőségű, tiszta aranyrúd. <color=yellow>Bárki vagyont fizetne érte!",
+  "MODR_GoldStack": "Aranyhalom",
+  "MODR_GoldStack_desc": "Rendezett halom tiszta aranyrúd díszítésnek.",
+  "MODR_GoldDeposit": "Aranylelőhely",
+  "MODR_IronDeposit": "Vaslelőhely",
+  "MODR_SilverDeposit": "Ezüstlelőhely",
+  "MODR_BlackmetalDeposit": "Feketefém-lelőhely",
+  "MODR_CoalDeposit": "Szénér"
+}

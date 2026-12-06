@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Златна руда",
+  "MODR_GoldOre_desc": "Рафинирана златна руда с високо качество. <color=yellow>За нея ще получите добра цена.",
+  "MODR_GoldOreLowGrade": "Нискокачествена златна руда",
+  "MODR_GoldOreLowGrade_desc": "Златна руда с ниско качество, пълна с примеси. <color=yellow>Все пак може да се продаде.",
+  "MODR_GoldIngot": "Златно кюлче",
+  "MODR_GoldIngot_desc": "Кюлче от чисто злато с перфектно качество. <color=yellow>Всеки би платил цяло състояние за него!",
+  "MODR_GoldStack": "Купчина злато",
+  "MODR_GoldStack_desc": "Спретната купчина кюлчета от чисто злато за украса.",
+  "MODR_GoldDeposit": "Златно находище",
+  "MODR_IronDeposit": "Железно находище",
+  "MODR_SilverDeposit": "Сребърно находище",
+  "MODR_BlackmetalDeposit": "Находище на черен метал",
+  "MODR_CoalDeposit": "Въглищна жила"
+}

@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "แร่ทอง",
+  "MODR_GoldOre_desc": "แร่ทองที่ผ่านการกลั่นกรองคุณภาพสูง <color=yellow>ขายได้ราคาดี",
+  "MODR_GoldOreLowGrade": "แร่ทองคุณภาพต่ำ",
+  "MODR_GoldOreLowGrade_desc": "แร่ทองคุณภาพต่ำที่เต็มไปด้วยสิ่งเจือปน <color=yellow>แต่ก็ยังขายได้",
+  "MODR_GoldIngot": "แท่งทองคำ",
+  "MODR_GoldIngot_desc": "แท่งทองคำบริสุทธิ์คุณภาพสมบูรณ์แบบ <color=yellow>ใครๆ ก็ยอมจ่ายเป็นเงินก้อนโตเพื่อให้ได้มา!",
+  "MODR_GoldStack": "กองทองคำ",
+  "MODR_GoldStack_desc": "กองแท่งทองคำบริสุทธิ์ที่เรียงอย่างเป็นระเบียบไว้ตกแต่ง",
+  "MODR_GoldDeposit": "แหล่งแร่ทอง",
+  "MODR_IronDeposit": "แหล่งแร่เหล็ก",
+  "MODR_SilverDeposit": "แหล่งแร่เงิน",
+  "MODR_BlackmetalDeposit": "แหล่งแร่โลหะดำ",
+  "MODR_CoalDeposit": "แหล่งถ่านหิน"
+}

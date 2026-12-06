@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Gullgrýti",
+  "MODR_GoldOre_desc": "Hreinsað hágæða gullgrýti. <color=yellow>Gott verð fæst fyrir það.",
+  "MODR_GoldOreLowGrade": "Lélegt gullgrýti",
+  "MODR_GoldOreLowGrade_desc": "Lélegt gullgrýti fullt af óhreinindum. <color=yellow>Það er samt hægt að selja það.",
+  "MODR_GoldIngot": "Gullstöng",
+  "MODR_GoldIngot_desc": "Stöng úr hreinu gulli í fullkomnum gæðum. <color=yellow>Hver sem er myndi borga auð fjár fyrir hana!",
+  "MODR_GoldStack": "Gullstafli",
+  "MODR_GoldStack_desc": "Snyrtilegur stafli af gullstöngum til skrauts.",
+  "MODR_GoldDeposit": "Gullæð",
+  "MODR_IronDeposit": "Járnæð",
+  "MODR_SilverDeposit": "Silfuræð",
+  "MODR_BlackmetalDeposit": "Svartmálmsæð",
+  "MODR_CoalDeposit": "Kolaæð"
+}

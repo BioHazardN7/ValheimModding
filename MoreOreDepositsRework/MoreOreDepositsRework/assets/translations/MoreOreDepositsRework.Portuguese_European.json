@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Minério de ouro",
+  "MODR_GoldOre_desc": "Minério de ouro refinado de alta qualidade. <color=yellow>Vai render um bom preço.",
+  "MODR_GoldOreLowGrade": "Minério de ouro de baixa qualidade",
+  "MODR_GoldOreLowGrade_desc": "Minério de ouro de baixa qualidade, cheio de impurezas. <color=yellow>Mesmo assim, pode ser vendido.",
+  "MODR_GoldIngot": "Barra de ouro",
+  "MODR_GoldIngot_desc": "Uma barra de ouro puro de qualidade perfeita. <color=yellow>Qualquer pessoa pagaria uma fortuna por ela!",
+  "MODR_GoldStack": "Pilha de ouro",
+  "MODR_GoldStack_desc": "Uma pilha arrumada de barras de ouro puro para decoração.",
+  "MODR_GoldDeposit": "Jazida de ouro",
+  "MODR_IronDeposit": "Jazida de ferro",
+  "MODR_SilverDeposit": "Jazida de prata",
+  "MODR_BlackmetalDeposit": "Jazida de metal negro",
+  "MODR_CoalDeposit": "Filão de carvão"
+}

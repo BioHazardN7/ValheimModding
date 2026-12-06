@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Ruda złota",
+  "MODR_GoldOre_desc": "Oczyszczona ruda złota wysokiej jakości. <color=yellow>Dostaniesz za nią dobrą cenę.",
+  "MODR_GoldOreLowGrade": "Ruda złota niskiej jakości",
+  "MODR_GoldOreLowGrade_desc": "Ruda złota niskiej jakości, pełna zanieczyszczeń. <color=yellow>Można ją jednak sprzedać.",
+  "MODR_GoldIngot": "Sztabka złota",
+  "MODR_GoldIngot_desc": "Sztabka czystego złota doskonałej jakości. <color=yellow>Każdy zapłaciłby za nią fortunę!",
+  "MODR_GoldStack": "Stos złota",
+  "MODR_GoldStack_desc": "Schludny stos sztabek czystego złota na ozdobę.",
+  "MODR_GoldDeposit": "Złoże złota",
+  "MODR_IronDeposit": "Złoże żelaza",
+  "MODR_SilverDeposit": "Złoże srebra",
+  "MODR_BlackmetalDeposit": "Złoże czarnego metalu",
+  "MODR_CoalDeposit": "Pokład węgla"
+}

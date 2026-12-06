@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "금광석",
+  "MODR_GoldOre_desc": "정제된 고품질 금광석입니다. <color=yellow>좋은 값에 팔립니다.",
+  "MODR_GoldOreLowGrade": "저품위 금광석",
+  "MODR_GoldOreLowGrade_desc": "불순물이 가득한 저품질 금광석입니다. <color=yellow>그래도 팔 수는 있습니다.",
+  "MODR_GoldIngot": "금괴",
+  "MODR_GoldIngot_desc": "완벽한 품질의 순금 괴입니다. <color=yellow>누구라도 큰돈을 주고 사려 할 것입니다!",
+  "MODR_GoldStack": "금괴 더미",
+  "MODR_GoldStack_desc": "장식용으로 가지런히 쌓아 둔 순금괴 더미입니다.",
+  "MODR_GoldDeposit": "금 광맥",
+  "MODR_IronDeposit": "철 광맥",
+  "MODR_SilverDeposit": "은 광맥",
+  "MODR_BlackmetalDeposit": "흑금속 광맥",
+  "MODR_CoalDeposit": "석탄 광맥"
+}

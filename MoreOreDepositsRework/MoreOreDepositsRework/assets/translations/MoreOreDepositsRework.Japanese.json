@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "金鉱石",
+  "MODR_GoldOre_desc": "精錬された高品質の金鉱石。 <color=yellow>いい値段で売れる。",
+  "MODR_GoldOreLowGrade": "低品位の金鉱石",
+  "MODR_GoldOreLowGrade_desc": "不純物だらけの低品質な金鉱石。 <color=yellow>それでも売ることはできる。",
+  "MODR_GoldIngot": "金のインゴット",
+  "MODR_GoldIngot_desc": "完璧な品質の純金のインゴット。 <color=yellow>誰もが大金を払ってでも欲しがる！",
+  "MODR_GoldStack": "金の山積み",
+  "MODR_GoldStack_desc": "装飾用に整然と積まれた純金のインゴット。",
+  "MODR_GoldDeposit": "金の鉱床",
+  "MODR_IronDeposit": "鉄の鉱床",
+  "MODR_SilverDeposit": "銀の鉱床",
+  "MODR_BlackmetalDeposit": "黒金属の鉱床",
+  "MODR_CoalDeposit": "石炭層"
+}

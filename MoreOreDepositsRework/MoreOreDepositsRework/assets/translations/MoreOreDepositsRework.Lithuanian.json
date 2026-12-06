@@ -1,0 +1,15 @@
+{
+  "MODR_GoldOre": "Aukso rūda",
+  "MODR_GoldOre_desc": "Rafinuota aukštos kokybės aukso rūda. <color=yellow>Už ją gausite gerą kainą.",
+  "MODR_GoldOreLowGrade": "Prastos kokybės aukso rūda",
+  "MODR_GoldOreLowGrade_desc": "Prastos kokybės aukso rūda, pilna priemaišų. <color=yellow>Vis tiek ją galima parduoti.",
+  "MODR_GoldIngot": "Aukso luitas",
+  "MODR_GoldIngot_desc": "Tobulos kokybės grynojo aukso luitas. <color=yellow>Kiekvienas už jį sumokėtų turtus!",
+  "MODR_GoldStack": "Aukso krūva",
+  "MODR_GoldStack_desc": "Tvarkinga grynojo aukso luitų krūva dekoracijai.",
+  "MODR_GoldDeposit": "Aukso telkinys",
+  "MODR_IronDeposit": "Geležies telkinys",
+  "MODR_SilverDeposit": "Sidabro telkinys",
+  "MODR_BlackmetalDeposit": "Juodojo metalo telkinys",
+  "MODR_CoalDeposit": "Anglies sluoksnis"
+}

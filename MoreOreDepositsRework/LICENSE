@@ -1,0 +1,128 @@
+MoreOreDepositsRework - License
+
+===============================
+
+Copyright (c) 2026 BioHazardN7 (changes and new works)
+Copyright (c) 2023 warp (original "More Ore Deposits")
+
+This project is a derivative of "More Ore Deposits" by warp, which was released under the MIT License. It therefore consists of two layers, and this file contains the terms of both. Keep this whole file with every copy of the project.
+
+-------------------------------
+PART 1 - Overview (a plain summary; the licence texts in Parts 2 and 3 are what counts)
+-------------------------------
+
+1. What is covered by what
+
+   * Changes and new works by BioHazardN7 (source code, translations, documentation, the Unity project and the assets created or modified for it, icons, materials) are licensed under the PolyForm Noncommercial License 1.0.0 (Part 2).
+   * The part that comes from the original "More Ore Deposits" by warp stays under the MIT License (Part 3). The MIT copyright notice and permission notice must be included in all copies and substantial portions of this project, which is why Part 3 is reproduced here in full and must never be removed.
+   * Nothing in this file takes away the rights that the MIT License gives to the original code of warp when it is obtained from its original source. The noncommercial limit of Part 2 applies to what BioHazardN7 added and to this project as it is distributed by BioHazardN7 and by people who receive it from him.
+
+2. In short (for this project as distributed by BioHazardN7)
+
+   * You may use it, copy it, change it and share it for any noncommercial purpose: personal use, hobby, study, a free mod package, charitable, educational and public bodies (see Part 2 for the exact wording).
+   * You may NOT use it commercially (sell it, put it behind a paywall, or use it for commercial gain) without a separate permission from BioHazardN7.
+   * Anyone you give a copy to must also get this file (or the terms URL) and the "Required Notice" lines.
+   * Credit is required: keep the notices; a mod page or README that names the original author (warp) and BioHazardN7 is expected when the code is reused as a base.
+
+3. Not covered
+
+   * Valheim, its assets, BepInEx, Jotunn, HarmonyLib and other third-party software are not part of this project, are not distributed with it, and stay under their own licences and terms.
+   * Translations other than Ukrainian were produced by an AI and are part of the project like any other text.
+
+4. This file is not legal advice. If you need certainty (for example for a commercial use, or for a different licence of your own changes), ask a lawyer or contact the author.
+
+   Ukrainian summary (non-binding, the English text prevails):
+   Changes and new works by BioHazardN7 are licensed under the PolyForm Noncommercial 1.0.0 license (non-commercial use only). A portion of the original mod *More Ore Deposits* by warp remains under the MIT license; its text (provided below in Part 3) must be included in all copies. Commercial use is prohibited without explicit permission from the author. Valheim, BepInEx, Jotunn, and other third-party components are not included here and are subject to their own respective licenses.
+
+-------------------------------
+PART 2 - Changes and new works by BioHazardN7
+-------------------------------
+
+PolyForm Noncommercial License 1.0.0
+<https://polyformproject.org/licenses/noncommercial/1.0.0>
+
+Acceptance
+
+In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
+
+Copyright License
+
+The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose. However, you may only distribute the software according to Distribution License and make changes or new works based on the software according to Changes and New Works License.
+
+Distribution License
+
+The licensor grants you an additional copyright license to distribute copies of the software. Your license to distribute covers distributing the software with changes and new works permitted by Changes and New Works License.
+
+Notices
+
+You must ensure that anyone who gets a copy of any part of the software from you also gets a copy of these terms or the URL for them above, as well as copies of any plain-text lines beginning with `Required Notice:` that the licensor provided with the software.
+
+Required Notice: Copyright (c) 2026 BioHazardN7. (https://github.com/BioHazardN7/ValheimModding/)
+
+Required Notice: Contains code and assets of More Ore Deposits, Copyright (c) 2023 warp, used under the MIT License (Part 3 below).
+
+Changes and New Works License
+
+The licensor grants you an additional copyright license to make changes and new works based on the software for any permitted purpose.
+
+Patent License
+
+The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.
+
+Noncommercial Purposes
+
+Any noncommercial purpose is a permitted purpose.
+
+Personal Uses
+
+Personal use for research, experiment, and testing for the benefit of public knowledge, personal study, private entertainment, hobby projects, amateur pursuits, or religious observance, without any anticipated commercial application, is use for a permitted purpose.
+
+Noncommercial Organizations
+
+Use by any charitable organization, educational institution, public research organization, public safety or health organization, environmental protection organization, or government institution is use for a permitted purpose regardless of the source of funding or obligations resulting from the funding.
+
+Fair Use
+
+You may have "fair use" rights for the software under the law. These terms do not limit them.
+
+No Other Rights
+
+These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else. These terms do not imply any other licenses.
+
+Patent Defense
+
+If you make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.
+
+Violations
+
+The first time you are notified in writing that you have violated any of these terms, or done anything with the software not covered by your licenses, your licenses can nonetheless continue if you come into full compliance with these terms, and take practical steps to correct past violations, within 32 days of receiving notice. Otherwise, all your licenses end immediately.
+
+No Liability
+
+As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.
+
+Definitions
+
+The licensor is the individual or entity offering these terms, and the software is the software the licensor makes available under these terms.
+
+You refers to the individual or entity agreeing to these terms.
+
+Your company is any legal entity, sole proprietorship, or other kind of organization that you work for, plus all organizations that have control over, are under the control of, or are under common control with that organization. Control means ownership of substantially all the assets of an entity, or the power to direct its management and policies by vote, contract, or otherwise. Control can be direct or indirect.
+
+Your licenses are all the licenses granted to you for the software under these terms.
+
+Use means anything you do with the software requiring one of your licenses.
+
+-------------------------------
+PART 3 - Original work "More Ore Deposits" by warp
+-------------------------------
+
+MIT License
+
+Copyright (c) 2023 warp
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

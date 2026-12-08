@@ -25,7 +25,7 @@ namespace ExtendedPortalSystem
         public const string DisplayName = "Extended Portal System";
         public const string Author = "BioHazardN7";
         // Keep equal to <Version> in the .csproj; the game compares it between the server and the clients.
-        public const string Version = "1.0.0";
+        public const string Version = "1.0.1";
 
         internal static ExtendedPortalSystemPlugin Instance { get; private set; }
 

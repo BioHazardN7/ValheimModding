@@ -59,12 +59,12 @@
 <summary><b>📥&nbsp;ВСТАНОВЛЕННЯ</b></summary>
 
 **Вимоги:**
-- BepInExPack Valheim.
+- BepInExPack Valheim
 - Jotunn
 
 **Встановлення:**
 1. Покладіть `ExtendedPortalSystem.dll` у `BepInEx/plugins/`.
-2. **Мод потрібен на сервері й у кожного клієнта**, причому всі повинні мати однакову версію.
+2. Мод **повинен бути встановлений** на **сервері** та у кожного **клієнта** однаковвої версії.
 3. Запустіть гру один раз. Буде створено файл `BepInEx/config/BioHazardN7.ExtendedPortalSystem.cfg`.
 
 </details>
@@ -128,13 +128,17 @@
 **ExtendedPortalSystem** натхненний ідеями, реалізованими в:
 - **AdvancedPortals** від **RandyKnapp**: портали з власними правилами предметів;
 - **XPortal** від **SpikeHimself**: вибір пункту призначення кожного порталу зі списку;
-- **TargetPortal** від **Smoothbrain**: вибір порталу призначення на карті.
-Вихідний код чи будь-які ресурси авторів оригінальних робіт в розробці моду **не використовувався**.
+- **TargetPortal** від **Smoothbrain**: вибір порталу призначення на карті.<br>
+Вихідний код чи будь-які ресурси авторів оригінальних робіт в розробці моду **не використовувалися**.
 
 </details>
 
 <details>
 <summary><b>📝&nbsp;СПИСОК ЗМІН</b></summary>
+
+## 1.0.1
+
+- **Виправлено:** мод порушував роботу авторизації адміністратора в Server Devcommands на виділених серверах.
 
 ## 1.0.0
 
@@ -207,12 +211,12 @@ The texts of the mod are **built into the DLL**.
 <summary><b>📥&nbsp;INSTALLATION</b></summary>
 
 **Requirements:**
-- BepInExPack Valheim.
+- BepInExPack Valheim
 - Jotunn
 
 **Installation:**
 1. Put `ExtendedPortalSystem.dll` into `BepInEx/plugins/`.
-2. **The mod is required on the server and on every client**, and all of them must have exactly the same version.
+2. The mod **must be installed** on the **server** and on every **client**. It must be the same version.
 3. Start the game once. The config file `BepInEx/config/BioHazardN7.ExtendedPortalSystem.cfg` is created.
 
 </details>
@@ -276,13 +280,17 @@ Item, station and key names are not case sensitive. Item ids: <https://valheim.f
 **ExtendedPortalSystem** is inspired by ideas implemented in:
 - **AdvancedPortals** by **RandyKnapp**: portals with their own item rules;
 - **XPortal** by **SpikeHimself**: choosing the destination of each portal from a list;
-- **TargetPortal** by **Smoothbrain**: choosing the destination portal on the map.
+- **TargetPortal** by **Smoothbrain**: choosing the destination portal on the map.<br>
 Source code or any resources from the authors of the original works were **not used** in the development of the mod.
 
 </details>
 
 <details>
 <summary><b>📝&nbsp;CHANGELOG</b></summary>
+
+## 1.0.1
+
+- **Fixed:** the mod broke the admin authorization of Server Devcommands on dedicated servers.
 
 ## 1.0.0
 

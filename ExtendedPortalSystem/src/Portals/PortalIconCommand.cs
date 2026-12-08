@@ -1,4 +1,3 @@
-using HarmonyLib;
 using Jotunn.Entities;
 using Jotunn.Managers;
 using System;
@@ -133,33 +132,6 @@ namespace ExtendedPortalSystem
         private static void Print(string text)
         {
             global::Console.instance?.Print(text);
-        }
-    }
-
-    /// <summary>
-    /// The console finds a command by its exact name, so "EPS" would not find the lower-case name Jotunn registers.
-    /// This adds "EPS" as a second name of the same command, after Jotunn has registered it.
-    /// </summary>
-    [HarmonyPatch(typeof(Terminal), "InitTerminal")]
-    internal static class PortalIconCommandAlias
-    {
-        /// <summary>Runs after the game has set up its console commands (Jotunn registers its own then), and adds the name EPS as a second name for the command.</summary>
-        [HarmonyPriority(Priority.Last)]
-        [HarmonyPostfix]
-        private static void Postfix()
-        {
-            Terminal.ConsoleCommand command = null;
-            foreach (KeyValuePair<string, Terminal.ConsoleCommand> pair in Terminal.commands)
-            {
-                if (string.Equals(pair.Key, "EPS", StringComparison.OrdinalIgnoreCase)) { command = pair.Value; break; }
-            }
-
-            if (command == null)
-            {
-                Log.Warn("The console command EPS was not found, so the name EPS could not be added.");
-                return;
-            }
-            Terminal.commands["EPS"] = command;
         }
     }
 }

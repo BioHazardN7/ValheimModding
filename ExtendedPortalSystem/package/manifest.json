@@ -1,6 +1,6 @@
 {
     "name": "ExtendedPortalSystem",
-    "version_number": "1.0.0",
+    "version_number": "1.0.1",
     "website_url": "https://discord.gg/8hdmpkCB6w",
     "description": "Adds seven configurable portals with custom rules, visuals, travel modes, map icons, and support for tamed animals and carts.",
     "dependencies": [

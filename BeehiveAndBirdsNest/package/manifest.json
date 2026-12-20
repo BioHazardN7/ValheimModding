@@ -1,0 +1,10 @@
+{
+    "name": "BeehiveAndBirdsNest",
+    "version_number": "1.1.0",
+    "website_url": "https://discord.gg/8hdmpkCB6w",
+    "description": "Options for beehives and birds' nests: honey/feather amount and production time, no proximity restriction, work in any biome, items spawning in front, full-stack drops, and an extra snap point for building.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2360",
+        "ValheimModding-Jotunn-2.30.3"
+    ]
+}

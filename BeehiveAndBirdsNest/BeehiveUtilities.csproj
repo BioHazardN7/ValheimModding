@@ -1,0 +1,70 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- GameDir (path to Valheim) is defined in GameDir.targets -->
+  <Import Project="GameDir.targets" />
+
+  <PropertyGroup>
+    <TargetFramework>net462</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>BeehiveUtilities</RootNamespace>
+    <AssemblyName>BeehiveAndBirdsNest</AssemblyName>
+    <!-- Assembly info (versions etc.) is kept in Properties\AssemblyInfo.cs -->
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Deterministic>true</Deterministic>
+    <DebugType>pdbonly</DebugType>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <!-- Version conflicts between UnityEngine.dll and its modules / Jotunn are harmless for a BepInEx plugin -->
+    <NoWarn>$(NoWarn);MSB3277</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug'">
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+  </PropertyGroup>
+
+  <!-- Reference assemblies for net462 come from NuGet, so the .NET Framework Developer Pack is not needed -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+  <!-- Jotunn: r2modman / Thunderstore layout first, then a plain BepInEx\plugins copy -->
+  <PropertyGroup>
+    <JotunnDll Condition="Exists('$(GameDir)\BepInEx\plugins\ValheimModding-Jotunn\Jotunn.dll')">$(GameDir)\BepInEx\plugins\ValheimModding-Jotunn\Jotunn.dll</JotunnDll>
+    <JotunnDll Condition="'$(JotunnDll)' == ''">$(GameDir)\BepInEx\plugins\Jotunn.dll</JotunnDll>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx">
+      <HintPath>$(GameDir)\BepInEx\core\BepInEx.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(GameDir)\BepInEx\core\0Harmony.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Jotunn">
+      <HintPath>$(JotunnDll)</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="assembly_valheim">
+      <HintPath>$(GameDir)\Valheim_Data\Managed\assembly_valheim.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="assembly_utils">
+      <HintPath>$(GameDir)\Valheim_Data\Managed\assembly_utils.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <!-- All Unity modules shipped with the game -->
+    <Reference Include="$(GameDir)\Valheim_Data\Managed\UnityEngine*.dll" Private="False" />
+  </ItemGroup>
+
+  <!-- After the build: the DLL is copied to the "package" folder (an existing file is overwritten),
+       then the "bin" and "obj" folders are removed. -->
+  <Target Name="PackageAndClean" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(MSBuildProjectDirectory)\package" SkipUnchangedFiles="false" OverwriteReadOnlyFiles="true" />
+    <RemoveDir Directories="$(MSBuildProjectDirectory)\bin;$(MSBuildProjectDirectory)\obj" />
+  </Target>
+
+</Project>

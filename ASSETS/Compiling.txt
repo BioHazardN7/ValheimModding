@@ -7,6 +7,9 @@ dotnet build ExtendedLocalization/ExtendedLocalization.csproj -c Debug
 dotnet build ExtendedPortalSystem/ExtendedPortalSystem.csproj -c Release
 dotnet build ExtendedPortalSystem/ExtendedPortalSystem.csproj -c Debug
 
+dotnet build FortifyEnchantmentCompat/FortifyEnchantmentCompat.csproj -c Release
+dotnet build FortifyEnchantmentCompat/FortifyEnchantmentCompat.csproj -c Debug
+
 dotnet build MoreOreDepositsRework/MoreOreDepositsRework.sln -c Release
 dotnet build MoreOreDepositsRework/MoreOreDepositsRework.sln -c Debug
 

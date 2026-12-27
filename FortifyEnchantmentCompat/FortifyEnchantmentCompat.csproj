@@ -1,0 +1,53 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net48</TargetFramework>
+		<OutputType>Library</OutputType>
+		<LangVersion>latest</LangVersion>
+		<AssemblyName>FortifyEnchantmentCompat</AssemblyName>
+		<RootNamespace>FortifyEnchantmentCompat</RootNamespace>
+		<GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+		<AssemblyVersion>1.0.0.0</AssemblyVersion>
+		<FileVersion>1.0.0.0</FileVersion>
+		<DebugType>none</DebugType>
+		<Optimize>true</Optimize>
+		<Prefer32Bit>false</Prefer32Bit>
+	</PropertyGroup>
+
+	<!-- Path to the base Valheim folder (override with the VALHEIM_INSTALL environment variable) -->
+	<PropertyGroup>
+		<VALHEIM_INSTALL Condition="'$(VALHEIM_INSTALL)' == ''">F:\SteamLibrary\steamapps\common\Valheim</VALHEIM_INSTALL>
+		<ManagedDir>$(VALHEIM_INSTALL)\valheim_Data\Managed</ManagedDir>
+		<BepInExCore>$(VALHEIM_INSTALL)\BepInEx\core</BepInExCore>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Reference Include="BepInEx">
+			<HintPath>$(BepInExCore)\BepInEx.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="0Harmony">
+			<HintPath>$(BepInExCore)\0Harmony.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="assembly_valheim">
+			<HintPath>$(ManagedDir)\assembly_valheim.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="UnityEngine">
+			<HintPath>$(ManagedDir)\UnityEngine.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+		<Reference Include="UnityEngine.CoreModule">
+			<HintPath>$(ManagedDir)\UnityEngine.CoreModule.dll</HintPath>
+			<Private>false</Private>
+		</Reference>
+	</ItemGroup>
+
+	<!-- After the build: the DLL is copied to the "package" folder (an existing file is overwritten), then the "bin" and "obj" folders are removed. -->
+	<Target Name="PackageAndClean" AfterTargets="Build">
+		<Copy SourceFiles="$(TargetPath)" DestinationFolder="$(MSBuildProjectDirectory)\package" SkipUnchangedFiles="false" OverwriteReadOnlyFiles="true" />
+		<RemoveDir Directories="$(MSBuildProjectDirectory)\bin;$(MSBuildProjectDirectory)\obj" />
+	</Target>
+
+</Project>

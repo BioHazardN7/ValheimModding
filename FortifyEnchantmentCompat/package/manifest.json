@@ -1,0 +1,11 @@
+{
+    "name": "FortifyEnchantmentCompat",
+    "version_number": "1.0.0",
+    "website_url": "https://discord.gg/8hdmpkCB6w",
+    "description": "Compatibility patch: makes FortifySkillsRedux protect the Enchantment skill (kg_Enchantment) of Valheim Enchantment System from being lost on death.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2360",
+        "Searica-FortifySkillsRedux-1.7.1",
+        "sighsorry-Valheim_Enchantment_System-1.9.18"
+    ]
+}

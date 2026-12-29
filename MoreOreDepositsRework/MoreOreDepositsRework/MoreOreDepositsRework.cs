@@ -19,13 +19,15 @@ namespace MoreOreDepositsRework
     [BepInIncompatibility(OriginalModGuid)]
     [NetworkCompatibility(CompatibilityLevel.EveryoneMustHaveMod, VersionStrictness.Patch)]
     [BepInDependency(MiningSkillGuid, BepInDependency.DependencyFlags.SoftDependency)]
+    [BepInDependency(ArmoryGuid, BepInDependency.DependencyFlags.SoftDependency)]
     internal partial class ReworkPlugin : BaseUnityPlugin, Configuration.IPlugin
     {
         #region Plugin Info
         public const string PluginGUID = "BioHazardN7.MoreOreDepositsRework";
         public const string PluginName = "MoreOreDepositsRework";
-        public const string PluginVersion = "2.0.0";
+        public const string PluginVersion = "2.0.1";
         public const string MiningSkillGuid = "org.bepinex.plugins.mining";
+        public const string ArmoryGuid = "Therzie.Armory";
         // The original "More Ore Deposits" by warp. BepInEx does not load this mod when that one is installed and writes an error to the log.
         public const string OriginalModGuid = "com.bepinex.MoreOreDeposits";
 
@@ -221,6 +223,16 @@ namespace MoreOreDepositsRework
         private Sprite goldOreIcon;
         private Sprite goldOreLowGradeIcon;
         private Sprite goldIngotIcon;
+
+        internal GameObject GoldOreItem
+        {
+            get { return goldOrePrefab; }
+        }
+
+        internal GameObject GoldOreLowGradeItem
+        {
+            get { return goldOreLowGradePrefab; }
+        }
 
         private void LoadAssets()
         {
@@ -622,12 +634,11 @@ namespace MoreOreDepositsRework
     /// N outputs, so the "several in, one out" ratio is done here for two items: low-grade gold ore (needs N per gold ore)
     /// and gold ore (needs N per gold ingot). Pieces that do not make a full set yet are remembered inside the station (ZDO)
     /// until the next piece arrives.
+    /// A set is only started when all its pieces are there (see SmelterQueuePatch).
     /// </summary>
     [HarmonyPatch(typeof(Smelter), "Spawn")]
     public static class SmelterRatioPatch
     {
-        private const string PendingKey = "MoreOreDepositsRework_Pending_";
-
         public static bool Prefix(Smelter __instance, string ore, ref int stack)
         {
             ReworkPlugin plugin = ReworkPlugin.Instance;
@@ -636,20 +647,7 @@ namespace MoreOreDepositsRework
                 return true;
             }
 
-            int ratio;
-            if (ore == ReworkPlugin.GoldOreLowGradePrefabName)
-            {
-                ratio = plugin.LowGradePerGoldOre;
-            }
-            else if (ore == ReworkPlugin.GoldOrePrefabName)
-            {
-                ratio = plugin.GoldOrePerIngot;
-            }
-            else
-            {
-                return true;
-            }
-
+            int ratio = SmelterRules.Ratio(ore);
             if (ratio <= 1)
             {
                 return true;
@@ -662,7 +660,7 @@ namespace MoreOreDepositsRework
                 return true;
             }
 
-            string key = PendingKey + ore;
+            string key = SmelterRules.PendingKey + ore;
             int pending = zdo.GetInt(key, 0) + stack;
             int produced = pending / ratio;
             zdo.Set(key, pending % ratio);

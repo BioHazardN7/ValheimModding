@@ -1,16 +1,14 @@
-<div style="text-align: center">
-<h1><b>FortifyEnchantmentCompat</b></h1>
-<img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/FEC_Screen_01.jpg" alt="Screen"><hr>
-</div>
+<h1 align="center"><b>Fortify Enchantment Compat</b></h1>
+<p align="center"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/FEC_Screen_01.jpg" alt="Screen"></p><hr>
 
-<details style="text-align: justify; padding: 10px; margin: 5px; border: 3px solid; border-radius: 8px;">
-<summary><b><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/12pxflag_ukr.png" alt="Українська">&nbsp;Українська</b></summary>
+<details style="text-align: justify; padding: 10px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<summary><b><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/Flag_UK_512.png" alt="Українська" width="23">&nbsp;Українська</b></summary>
 
 Патч сумісності між **FortifySkillsRedux** і **Valheim Enchantment System**. Він змушує Fortify захищати навик зачарування (`kg_Enchantment`) від втрати при смерті так само, як і будь-який інший навик. Без цього патча Fortify цей навик не захищає.
 
 ---
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>❓&nbsp;У ЧОМУ ПРОБЛЕМА І ЯК ЦЕ ПРАЦЮЄ</b></summary>
 
 Fortify веде для кожного навика другий, «захищений» рівень. Він росте разом з основним навиком, а при смерті основний навик опускається не нижче за нього. Облік XP для захищеного рівня та множник XP активного навика Fortify застосовує в `Skills.Skill.Raise`.
@@ -28,7 +26,7 @@ Valheim Enchantment System **не викликає `Skills.Skill.Raise`** для
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📥&nbsp;ВСТАНОВЛЕННЯ</b></summary>
 
 **Вимоги:**
@@ -45,7 +43,7 @@ Valheim Enchantment System **не викликає `Skills.Skill.Raise`** для
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>🛠️&nbsp;НАЛАШТУВАННЯ</b></summary>
 
 У мода **немає власного конфігу**. Для навика зачарування діють налаштування FortifySkillsRedux (`BepInEx/config/Searica.Valheim.FortifySkillsRedux.cfg`):
@@ -62,7 +60,7 @@ Valheim Enchantment System **не викликає `Skills.Skill.Raise`** для
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>⛓️&nbsp;СУМІСНІСТЬ</b></summary>
 
 Перевірено для:
@@ -75,7 +73,7 @@ Valheim Enchantment System **не викликає `Skills.Skill.Raise`** для
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📜&nbsp;АВТОРИ ТА ПОДЯКИ</b></summary>
 
 Цей мод лише взаємодіє з іншими модами під час роботи гри і не містить їхнього коду чи ресурсів:
@@ -92,7 +90,7 @@ Valheim Enchantment System **не викликає `Skills.Skill.Raise`** для
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📝&nbsp;СПИСОК ЗМІН</b></summary>
 
 ## 1.0.0
@@ -103,14 +101,14 @@ Valheim Enchantment System **не викликає `Skills.Skill.Raise`** для
 
 </details>
 
-<details style="text-align: justify; padding: 10px; margin: 5px; border: 3px solid; border-radius: 8px;">
-<summary><b><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/12pxflag_usa.png" alt="English">&nbsp;English</b></summary>
+<details style="text-align: justify; padding: 10px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<summary><b><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/Flag_US_512.png" alt="English" width="23">&nbsp;English</b></summary>
 
 A compatibility patch between **FortifySkillsRedux** and **Valheim Enchantment System**. It makes Fortify protect the Enchantment skill (`kg_Enchantment`) from being lost on death, just like any other skill. Without this patch Fortify does not protect that skill.
 
 ---
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>❓&nbsp;THE PROBLEM AND HOW IT WORKS</b></summary>
 
 Fortify keeps a second, "fortified" level for every skill. It grows together with the active skill, and on death the active skill is lowered no further than that level. Fortify tracks the fortified level XP and applies the active skill XP multiplier in `Skills.Skill.Raise`.
@@ -128,7 +126,7 @@ Everything else (saving, restoring the level on death, level-up messages for the
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📥&nbsp;INSTALLATION</b></summary>
 
 **Requirements:**
@@ -145,7 +143,7 @@ If either of the two mods is missing, the plugin does nothing and only writes a 
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>🛠️&nbsp;CONFIGURATION</b></summary>
 
 The mod has **no config of its own**. The Enchantment skill uses the settings of FortifySkillsRedux (`BepInEx/config/Searica.Valheim.FortifySkillsRedux.cfg`):
@@ -162,7 +160,7 @@ The mod has **no config of its own**. The Enchantment skill uses the settings of
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>⛓️&nbsp;COMPATIBILITY</b></summary>
 
 Tested with:
@@ -175,7 +173,7 @@ The *FortifySkillsReborn* fork (different GUID) is not supported and has not bee
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📜&nbsp;CREDITS</b></summary>
 
 This mod only interacts with other mods at runtime and contains no code or assets from them:
@@ -192,7 +190,7 @@ The code and documentation were created with the help of AI (Claude).
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📝&nbsp;CHANGELOG</b></summary>
 
 ## 1.0.0
@@ -205,7 +203,6 @@ The code and documentation were created with the help of AI (Claude).
 
 ---
 
-<table width=100%><tr>
-<td style="text-align: center; padding: 10px; margin: 5px;" ><b><a href="https://discord.gg/8hdmpkCB6w"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/icon_discord.png" alt="Discord">&nbsp;Discord</a></b></td>
-<td style="text-align: center; padding: 10px; margin: 5px;" ><b><a href="https://github.com/BioHazardN7/ValheimModding"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/icon_github.png" alt="GitHub">&nbsp;GitHub</a></b></td>
-</tr></table>
+<p align="center"><b>
+<a href="https://discord.gg/8hdmpkCB6w"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/Icon_Discord_512.png" alt="Discord" width="12">&nbsp;Discord</a>&nbsp;&nbsp;&nbsp;|&nbsp;|&nbsp;&nbsp;&nbsp;<a href="https://github.com/BioHazardN7/ValheimModding"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/Icon_GitHub_512.png" alt="GitHub" width="12">&nbsp;GitHub</a>
+</b></P>

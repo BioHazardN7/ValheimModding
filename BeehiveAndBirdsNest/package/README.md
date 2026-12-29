@@ -1,24 +1,24 @@
-<div style="text-align: center">
-<h1><b>Beehive & Birds Nest</b></h1>
-<img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/BABN_Screen_01.jpg" width="50%" alt="Poster"><hr>
-</div>
+<h1 align="center"><b>Beehive & Birds Nest</b></h1>
+<p align="center"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/BABN_Screen_01.jpg" width="50%" alt="Poster"></p><hr>
 
-<details style="text-align: justify; padding: 10px; margin: 5px; border: 3px solid; border-radius: 8px;">
-<summary><b><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/12pxflag_ukr.png" alt="Українська">&nbsp;Українська</b></summary>
+<details style="text-align: justify; padding: 10px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<summary><b><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/Flag_UK_512.png" alt="Українська" width="23">&nbsp;Українська</b></summary>
 
 Декілька налаштувань для вуликів і пташиних гнізд: кількість меду / пір'я, час їх створення, вимкнення перевірки "потрібно більше відкритого простору", робота в будь-якому біомі, поява предметів перед об'єктом, видача предметів повними стаками та додаткова точка прив'язки (SnapPoint) для будівництва.
 
 ---
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📖&nbsp;ДЕ ЗНАХОДИТЬСЯ ПЕРЕД ВУЛИКА/ГНІЗДА</b></summary>
-<div style="text-align: center;">
+
+<p align="center">
 <img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/BABN_Screen_04.jpg" alt="Front">
 <img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/BABN_Screen_05.jpg" alt="Front">
-</div>
+</p>
+
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📥&nbsp;ВСТАНОВЛЕННЯ</b></summary>
 
 **Вимоги:**
@@ -32,7 +32,7 @@
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>🛠️&nbsp;НАЛАШТУВАННЯ</b></summary>
 
 Конфіг-файл: `BepInEx/config/BioHazardN7.BeehiveAndBirdsNest.cfg`, створюється при першому запуску.
@@ -59,7 +59,7 @@
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>⛓️&nbsp;СУМІСНІСТЬ</b></summary>
 
 Не встановлюйте цей мод разом з оригінальними модами. Вони змінюють ті самі значення вуликів, і BepInEx не завантажить цей мод, поки встановлений хтось із них:
@@ -70,7 +70,7 @@
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📜&nbsp;АВТОРИ ТА ПОДЯКИ</b></summary>
 
 Цей мод створений на основі праці інших авторів:
@@ -91,7 +91,7 @@ MenNoWar розчарований у Valheim і не робить для неї 
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📝&nbsp;СПИСОК ЗМІН</b></summary>
 
 ### 1.1.0 – Beehive & Birds Nest
@@ -124,22 +124,24 @@ MenNoWar розчарований у Valheim і не робить для неї 
 
 </details>
 
-<details style="text-align: justify; padding: 10px; margin: 5px; border: 3px solid; border-radius: 8px;">
-<summary><b><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/12pxflag_usa.png" alt="English">&nbsp;English</b></summary>
+<details style="text-align: justify; padding: 10px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<summary><b><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/Flag_US_512.png" alt="English" width="23">&nbsp;English</b></summary>
 
 A few options for beehives and birds' nests: the amount of honey / feathers, the time it takes to generate them, disabling the "bees need more space" check, working in any biome, spawning the items in front of the object, giving the items as full stacks, and an extra snap point (SnapPoint) for building.
 
 ---
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📖&nbsp;WHERE THE FRONT OF THE HIVE/NEST IS LOCATED</b></summary>
-<div style="text-align: center;">
+
+<p align="center">
 <img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/BABN_Screen_04.jpg" alt="Front">
 <img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/BABN_Screen_05.jpg" alt="Front">
-</div>
+</p>
+
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📥&nbsp;INSTALLATION</b></summary>
 
 **Requirements:**
@@ -153,7 +155,7 @@ A few options for beehives and birds' nests: the amount of honey / feathers, the
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>🛠️&nbsp;CONFIGURATION</b></summary>
 
 Config file: `BepInEx/config/BioHazardN7.BeehiveAndBirdsNest.cfg`, created on the first launch.
@@ -180,7 +182,7 @@ Config file: `BepInEx/config/BioHazardN7.BeehiveAndBirdsNest.cfg`, created on th
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>⛓️&nbsp;COMPATIBILITY</b></summary>
 
 Do not install this mod together with the original mods. They change the same beehive values, and BepInEx will not load this mod while one of them is installed:
@@ -191,7 +193,7 @@ Working together with other mods for beehives and nests has not been tested.
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📜&nbsp;CREDITS</b></summary>
 
 This mod is based on the work of other authors:
@@ -212,7 +214,7 @@ The parts of the code that come from the original mods remain the work of their 
 
 </details>
 
-<details style="text-align: justify; padding: 5px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📝&nbsp;CHANGELOG</b></summary>
 
 ### 1.1.0 – Beehive & Birds Nest
@@ -245,15 +247,16 @@ The parts of the code that come from the original mods remain the work of their 
 
 </details>
 
-<details style="padding: 10px; margin: 5px; border: 3px solid; border-radius: 8px;">
-<summary><b>🌄&nbsp;Скріншоти | Screens</b></summary>
-<div style="text-align: center;">
+<details style="padding: 10px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<summary><b><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/Icon_Wallpapers_512.jpg" alt="Screens" width="23">&nbsp;Скріншоти | Screens</b></summary>
+<p align="center">
 <img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/BABN_Screen_02.gif" alt="Screen">
 <img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/BABN_Screen_03.gif" alt="Screen">
-</div>
+</p>
 </details>
 
 ---
 
-| <b><a href="https://discord.gg/8hdmpkCB6w"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/icon_discord.png" alt="Discord"> Discord</a></b> | <b><a href="https://github.com/BioHazardN7/ValheimModding"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/icon_github.png" alt="GitHub"> GitHub</a></b> |
-|----|----|
+<p align="center"><b>
+<a href="https://discord.gg/8hdmpkCB6w"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/Icon_Discord_512.png" alt="Discord" width="12">&nbsp;Discord</a>&nbsp;&nbsp;&nbsp;|&nbsp;|&nbsp;&nbsp;&nbsp;<a href="https://github.com/BioHazardN7/ValheimModding"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/Icon_GitHub_512.png" alt="GitHub" width="12">&nbsp;GitHub</a>
+</b></P>

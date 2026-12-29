@@ -1,14 +1,15 @@
-<details>
-<summary><b><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/12pxflag_ukr.png" alt="Українська"> Українська</b></summary>
+<h1 align="center"><b>More Ore Deposits Rework</b></h1>
+<p align="center"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_09.jpg" alt="Poster" width="50%"></p><hr>
 
-# MoreOreDepositsRework
+<details style="text-align: justify; padding: 10px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<summary><b><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/Flag_UK_512.png" alt="Українська" width="23">&nbsp;Українська</b></summary>
 
 Додає у світ невеликі поклади руди та багатоетапну переробку золота.<br>
 Засновано на <b><a href="https://thunderstore.io/c/valheim/p/warpalicious/More_Ore_Deposits/">More Ore Deposits</a></b> v1.4.1 автора <b><a href="https://thunderstore.io/c/valheim/p/warpalicious/">warpalicious</a></b>.
 
 ---
 
-<details>
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📖&nbsp;ДЕТАЛЬНИЙ ОПИС</b></summary>
 
 - Під час генерації світу з'являються невеликі поклади золота в Чорному лісі, заліза й вугілля на болотах, срібла в горах, чорного металу на рівнинах. Поклади видобуваються кайлом.
@@ -24,6 +25,7 @@
   - Низькопробну золоту руду, золоту руду та золоті злитки можна **продати торговцям**;
   - Низькопробну золоту руду, золоту руду та золоті злитки **не можна телепортувати**.
 - Працює разом із модом на навичку **Mining** від SmoothBrain: за видобуток покладів нараховується досвід навички, а її бонуси діють за правилами мода Mining.
+- Сумісний з **Armory** від *Therzie* (не обов'язковий): плавильня `Armory_TW` переплавляє низькопробну золоту руду на золоту руду так само, як звичайна плавильня (золоту руду на злитки не переплавляє).
 
 ## Поклади
 
@@ -49,7 +51,7 @@
 
 </details>
 
-<details>
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📥&nbsp;ВСТАНОВЛЕННЯ</b></summary>
 
 **Вимоги:**
@@ -75,7 +77,7 @@
 
 </details>
 
-<details>
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>🛠️&nbsp;НАЛАШТУВАННЯ</b></summary>
 
 Файл: `BepInEx/config/BioHazardN7.MoreOreDepositsRework.cfg`, створюється при першому запуску. Усі параметри синхронізуються з сервером.
@@ -101,22 +103,37 @@
 
 </details>
 
-<details>
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>🔧&nbsp;ВИПРАВЛЕННЯ ПОМИЛОК</b></summary>
 
 - <b>Навичка <a href="https://valheim.hexium.gg/mods/Smoothbrain/Mining">Mining</a> (<a href="https://valheim.hexium.gg/teams/Smoothbrain">SmoothBrain</a>):</b> в оригінальному моді її робота з покладами не підтримувалася. Тепер поклади сумісні з навичкою: за видобуток нараховується досвід (перевірено в грі). Поклад є звичайним об'єктом, який руйнується лише кайлом, а саме такі об'єкти мод Mining вважає ціллю добування.
 
 </details>
 
-<details>
-<summary><b>📜&nbsp;АВТОРСТВО</b></summary>
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
+<summary><b>📜&nbsp;АВТОРИ ТА ПОДЯКИ</b></summary>
 
 Даний мод заснований на <b><a href="https://github.com/jneb802/More-Ore-Deposits">вихідному коді</a></b> мода <b><a href="https://thunderstore.io/c/valheim/p/warpalicious/More_Ore_Deposits/">More Ore Deposits</a></b> v1.4.1 автора <b><a href="https://thunderstore.io/c/valheim/p/warpalicious/">warpalicious</a></b>. Деякі механіки були доопрацьовані, розширені та перероблені за допомогою ШІ (<b><a href="https://claude.ai/">Claude</a></b>).
 
 </details>
 
-<details>
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📝&nbsp;СПИСОК ЗМІН</b></summary>
+
+## 2.0.1
+
+### Нове: сумісність з Armory (Therzie)
+
+- Плавильня `Armory_TW` тепер переплавляє **низькопробну золоту руду** (`GoldOreLowGrade`) на **золоту руду** (`PureGoldOre`) з тим самим співвідношенням, часом переробки й правилами, що й звичайна плавильня.
+- `Armory_TW` не переплавляє золоту руду на золоті злитки: це, як і раніше, робота доменної печі.
+- Armory не є обов'язковою залежністю.
+
+### Виправлені помилки
+
+- **Непарний шматок руди міг пропасти**: за непарної кількості шматків (наприклад, 5) плавильня споживала останній і чекала на ще один, а якщо її зламати, цей шматок губився. Тепер неповний набір не починається: шматок чекає в черзі, вугілля не витрачається.
+- Інші руди з тієї самої черги переплавляються як зазвичай, попереду шматка, що чекає.
+- Якщо зруйнувати або розібрати піч, повертаються й шматки, вже спожиті для незавершеного результату, зокрема ті, що залишилися з версії 2.0.0.
+- Правила враховують співвідношення з конфігу, тож діють і для золотої руди в доменній печі, якщо на злиток потрібно більше 1 шматка.
 
 ## 2.0.0
 
@@ -182,17 +199,15 @@
 
 </details>
 
----
-
-<details>
-<summary><b><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/12pxflag_usa.png" alt="English"> English</b></summary>
-
-# MoreOreDepositsRework
+<details style="text-align: justify; padding: 10px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<summary><b><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/Flag_US_512.png" alt="English" width="23">&nbsp;English</b></summary>
 
 Adds small ore deposits to the world and a multi-stage gold processing chain.<br>
 Based on <b><a href="https://thunderstore.io/c/valheim/p/warpalicious/More_Ore_Deposits/">More Ore Deposits</a></b> v1.4.1 by <b><a href="https://thunderstore.io/c/valheim/p/warpalicious/">warpalicious</a></b>.
 
-<details>
+---
+
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📖&nbsp;DETAILED DESCRIPTION</b></summary>
 
 - During world generation, small deposits appear: gold in the Black Forest, iron and coal in the swamps, silver in the mountains, and black metal on the plains. These deposits are mined using a pickaxe.
@@ -208,6 +223,7 @@ Based on <b><a href="https://thunderstore.io/c/valheim/p/warpalicious/More_Ore_D
   - Low-grade gold ore, gold ore and gold ingots can be **sold to traders**;
   - Low-grade gold ore, gold ore and gold ingots **cannot be teleported**;
 - Works together with SmoothBrain's **Mining** skill mod: mining the deposits gives skill experience, and the skill bonuses follow the rules of the Mining mod.
+- Compatible with **Armory** by *Therzie* (optional): the smelter `Armory_TW` smelts low-grade gold ore into gold ore just like the vanilla one (Dosn't smelt gold ore into ingots).
 
 ## Deposits
 
@@ -233,7 +249,7 @@ The texts of the mod are **built into the DLL**.
 
 </details>
 
-<details>
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📥&nbsp;INSTALLATION</b></summary>
 
 **Requirements:**
@@ -259,7 +275,7 @@ The texts of the mod are **built into the DLL**.
 
 </details>
 
-<details>
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>🛠️&nbsp;CONFIGURATION</b></summary>
 
 File: `BepInEx/config/BioHazardN7.MoreOreDepositsRework.cfg`, created on the first launch. All entries are synchronised from the server.
@@ -285,22 +301,37 @@ File: `BepInEx/config/BioHazardN7.MoreOreDepositsRework.cfg`, created on the fir
 
 </details>
 
-<details>
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>🔧&nbsp;BUG FIXES</b></summary>
 
 - <b><a href="https://valheim.hexium.gg/mods/Smoothbrain/Mining">Mining</a> skill (<a href="https://valheim.hexium.gg/teams/Smoothbrain">SmoothBrain</a>):</b> the original mod was not supported by the Mining skill. The deposits are now compatible: mining them gives skill experience (checked in game). A deposit is a regular destructible object that only a pickaxe can destroy, which is exactly what the Mining mod treats as a mining target.
 
 </details>
 
-<details>
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📜&nbsp;CREDITS</b></summary>
 
 This mod is based on the <b><a href="https://github.com/jneb802/More-Ore-Deposits">source code</a></b> of the <b><a href="https://thunderstore.io/c/valheim/p/warpalicious/More_Ore_Deposits/">More Ore Deposits</a></b> v1.4.1 mod by <b><a href="https://thunderstore.io/c/valheim/p/warpalicious/">warpalicious</a></b>. Certain mechanics have been refined, expanded, and reworked with the help of AI (<b><a href="https://claude.ai/">Claude</a></b>).
 
 </details>
 
-<details>
+<details style="text-align: justify; padding: 5px; margin: 5px; border: 1px solid; border-radius: 8px;">
 <summary><b>📝&nbsp;CHANGELOG</b></summary>
+
+## 2.0.1
+
+### New: Armory (Therzie) compatibility
+
+- The smelter `Armory_TW` now smelts **Low-Grade Gold Ore** (`GoldOreLowGrade`) into **Gold Ore** (`PureGoldOre`), with the same ratio, processing time and rules as the vanilla Smelter.
+- `Armory_TW` does not smelt Gold Ore into Gold Ingots; that remains a job for the Blast Furnace.
+- Armory is optional and not a required dependency.
+
+### Bug Fixes
+
+- **The odd piece of ore could be lost**: with an odd number of pieces (for example, 5), the Smelter consumed the last one and waited for another, and that piece was lost if the Smelter was destroyed. Now an incomplete set is not started: the piece waits in the queue and no coal is used.
+- Other ores in the same queue are smelted as usual, ahead of the waiting piece.
+- Destroying or dismantling a station also returns the pieces already consumed for an unfinished result, including those left over from version 2.0.0.
+- These rules follow the ratios set in the config, so they also apply to Gold Ore in the Blast Furnace if it takes more than 1 piece per ingot.
 
 ## 2.0.0
 
@@ -366,22 +397,23 @@ This mod is based on the <b><a href="https://github.com/jneb802/More-Ore-Deposit
 
 </details>
 
----
-
-<details>
-<summary><b>🌄&nbsp;Screens</b></summary>
-
-![MoreOreDepositsRework](https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_01.jpg)
-![MoreOreDepositsRework](https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_02.jpg)
-![MoreOreDepositsRework](https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_03.jpg)
-![MoreOreDepositsRework](https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_04.jpg)
-![MoreOreDepositsRework](https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_05.jpg)
-![MoreOreDepositsRework](https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_06.jpg)
-![MoreOreDepositsRework](https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_07.jpg)
-![MoreOreDepositsRework](https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_08.jpg)
-![MoreOreDepositsRework](https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_09.jpg)
-
+<details style="padding: 10px; margin: 5px; border: 2px solid; border-radius: 8px;">
+<summary><b><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/Icon_Wallpapers_512.jpg" alt="Screens" width="23">&nbsp;Скріншоти | Screens</b></summary>
+<p align="center">
+<img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_01.jpg" alt="Screen">
+<img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_02.jpg" alt="Screen">
+<img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_03.jpg" alt="Screen">
+<img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_04.jpg" alt="Screen">
+<img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_05.jpg" alt="Screen">
+<img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_06.jpg" alt="Screen">
+<img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_07.jpg" alt="Screen">
+<img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_08.jpg" alt="Screen">
+<img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/MODR_Screen_09.jpg" alt="Screen">
+</p>
 </details>
 
-| <b><a href="https://discord.gg/8hdmpkCB6w"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/icon_discord.png" alt="Discord"> Discord</a></b> | <b><a href="https://github.com/BioHazardN7/ValheimModding"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/icon_github.png" alt="GitHub"> GitHub</a></b> |
-|----|----|
+---
+
+<p align="center"><b>
+<a href="https://discord.gg/8hdmpkCB6w"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/Icon_Discord_512.png" alt="Discord" width="12">&nbsp;Discord</a>&nbsp;&nbsp;&nbsp;|&nbsp;|&nbsp;&nbsp;&nbsp;<a href="https://github.com/BioHazardN7/ValheimModding"><img src="https://raw.githubusercontent.com/BioHazardN7/ValheimModding/refs/heads/main/ASSETS/WEB/Icon_GitHub_512.png" alt="GitHub" width="12">&nbsp;GitHub</a>
+</b></P>

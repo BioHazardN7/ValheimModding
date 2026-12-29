@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.0.1
+
+### New: Armory (Therzie) compatibility
+
+- The smelter `Armory_TW` now smelts **Low-Grade Gold Ore** (`GoldOreLowGrade`) into **Gold Ore** (`PureGoldOre`), with the same ratio, processing time and rules as the vanilla Smelter.
+- `Armory_TW` does not smelt Gold Ore into Gold Ingots; that remains a job for the Blast Furnace.
+- Armory is optional and not a required dependency.
+
+### Bug Fixes
+
+- **The odd piece of ore could be lost**: with an odd number of pieces (for example, 5), the Smelter consumed the last one and waited for another, and that piece was lost if the Smelter was destroyed. Now an incomplete set is not started: the piece waits in the queue and no coal is used.
+- Other ores in the same queue are smelted as usual, ahead of the waiting piece.
+- Destroying or dismantling a station also returns the pieces already consumed for an unfinished result, including those left over from version 2.0.0.
+- These rules follow the ratios set in the config, so they also apply to Gold Ore in the Blast Furnace if it takes more than 1 piece per ingot.
+
 ## 2.0.0
 
 ### New: Multi-stage Gold Processing

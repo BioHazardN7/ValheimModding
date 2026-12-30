@@ -54,4 +54,10 @@
     </Reference>
   </ItemGroup>
 
+  <!-- After the build: the DLL is copied to the "package" folder (an existing file is overwritten), then the "bin" and "obj" folders are removed. -->
+  <Target Name="PackageAndClean" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(MSBuildProjectDirectory)\package" SkipUnchangedFiles="false" OverwriteReadOnlyFiles="true" />
+    <RemoveDir Directories="$(MSBuildProjectDirectory)\bin;$(MSBuildProjectDirectory)\obj" />
+  </Target>
+
 </Project>
